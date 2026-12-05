@@ -1,180 +1,148 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080E1A,50:10263B,100:075985&height=190&section=header&text=ABISHEK%20E&fontSize=55&fontColor=E0F2FE&fontAlignY=42&desc=SOFTWARE%20DEVELOPMENT%20%7C%20MCA%20STUDENT&descSize=15&descColor=67E8F9&descAlignY=70" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,50:142D46,100:087E9B&height=230&section=header&text=ABISHEK%20E&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descSize=18&descColor=67E8F9&descAlignY=65" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Python+%7C+Java+Programmer;MCA+Student+%40+VISTAS;Building+Projects+%7C+Learning+Every+Day" />
+<h2>Welcome to My Digital Space 👋</h2>
+
+<p>
+  <b>MCA Student</b> &nbsp; • &nbsp;
+  <b>BCA Graduate</b> &nbsp; • &nbsp;
+  <b>Technology Enthusiast</b>
+</p>
+
+<a href="https://github.com/Abishek2427">
+  <img src="https://img.shields.io/badge/Explore%20My%20GitHub-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="top">
+## ✦ About Me
 
-## `01 / PROFILE`
+Hello! I'm **Abishek E**, an MCA student at VISTAS and a BCA graduate with a strong interest in software development and emerging technologies.
 
-```python
-class Abishek:
-    def __init__(self):
-        self.education = "MCA @ VISTAS"
-        self.background = "BCA Graduate"
-        self.role = "Aspiring Software Developer"
+I enjoy transforming ideas into practical applications, exploring programming concepts, and continuously improving my technical skills.
 
-        self.languages = [
-            "Python",
-            "Java"
-        ]
-
-        self.tools = [
-            "Power BI",
-            "VS Code",
-            "Google Colab"
-        ]
-
-    def current_focus(self):
-        return [
-            "Software Development",
-            "Programming",
-            "Problem Solving",
-            "Data Visualization"
-        ]
-```
-
-</td>
-<td width="40%" valign="top">
-
-## `02 / QUICK INFO`
-
-**EDUCATION**
-
-MCA — VISTAS
-
-BCA — VISTAS
-
-**INTERESTS**
-
-- Software Engineering
-- Python Development
-- Java Programming
-- Data Visualization
-
-**MINDSET**
-
-`Learn → Build → Improve`
-
-</td>
-</tr>
-</table>
+- 🎓 Pursuing Master of Computer Applications (MCA) at VISTAS
+- 💻 Interested in Software Development and Engineering
+- 🐍 Python Programming
+- ☕ Java Programming
+- 📊 Exploring Data Analytics and Visualization
+- 🚀 Building projects and learning through practical experience
+- 🎯 Aspiring to become a Software Engineer
 
 ---
 
-## `03 / TECH STACK`
-
-<p align="center"><b>PROGRAMMING LANGUAGES</b></p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
-</p>
-
-<p align="center"><b>DEVELOPMENT ENVIRONMENT & TOOLS</b></p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
-<img src="https://img.shields.io/badge/Google%20Colab-Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
-<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
-
----
-
-## `04 / SELECTED PROJECTS`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01. Diabetes Prediction
-
-**DOMAIN:** Machine Learning
-
-A Python-based prediction application that analyzes health-related parameters to estimate diabetes risk.
-
-`Python` `Machine Learning`
-
-</td>
-<td width="50%" valign="top">
-
-### 02. Malware Detection System
-
-**DOMAIN:** Cybersecurity
-
-An academic project focused on identifying potentially malicious files through Python-based techniques.
-
-`Python` `Security`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03. Online Polling System
-
-**DOMAIN:** Application Development
-
-A web application designed to manage polls and online voting activities.
-
-`Web Development`
-
-</td>
-<td width="50%" valign="top">
-
-### 04. Event Enrollment Hub
-
-**DOMAIN:** Application Development
-
-An event enrollment application focused on participant registration and management.
-
-`Application Development`
-
-</td>
-</tr>
-</table>
-
----
-
-## `05 / GITHUB ANALYTICS`
+## ✦ Programming Languages
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abishek2427&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" />
+<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abishek2427&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9" />
+</div>
+
+## ✦ Tools & Technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/GOOGLE%20COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
 
 </div>
 
 ---
 
-## `06 / CONNECT`
+## ✦ Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🩺 Diabetes Prediction System</h3>
+
+A machine learning application designed to predict diabetes using health-related parameters.
+
+**Technologies:** Python, Machine Learning
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🛡️ Malware Detection System</h3>
+
+An academic project focused on identifying potentially malicious files.
+
+**Technology:** Python
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🗳️ Online Polling System</h3>
+
+A web-based application designed for online voting and poll management.
+
+**Focus:** Application Development
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📅 Event Enrollment Hub</h3>
+
+An application designed to organize event enrollment and participant registration.
+
+**Focus:** Application Development
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abishek2427&theme=github_dark" width="100%" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abishek2427&theme=github_dark" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abishek2427&theme=github_dark" width="49%" />
+
+</div>
+
+---
+
+## ✦ Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/Abishek2427">
-<img src="https://img.shields.io/badge/GitHub-ABISHEK2427-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-ABISHEK2427-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**OPEN TO LEARNING • COLLABORATION • OPPORTUNITIES**
+<a href="https://github.com/Abishek2427">
+  <b>Explore My Repositories →</b>
+</a>
 
-</div>
+<br/><br/>
 
----
+<i>Always learning. Always building. Always growing.</i>
 
-<div align="center">
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080E1A,100:075985&height=65&section=footer&text=BUILDING%20THE%20FUTURE%20ONE%20COMMIT%20AT%20A%20TIME&fontSize=13&fontColor=BAE6FD" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,50:142D46,100:087E9B&height=110&section=footer" />
 
 </div>
