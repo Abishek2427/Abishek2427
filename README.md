@@ -36,7 +36,17 @@ An application project focused on event enrollment and management.
 ## Career Objective
 
 To begin my professional career as a Software Developer, apply my programming knowledge to real-world challenges, and continuously grow as a technology professional.
+## 🛠️ Technical Skills
 
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Frameworks & Databases
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ## Connect With Me
 
 - GitHub: https://github.com/Abishek2427
