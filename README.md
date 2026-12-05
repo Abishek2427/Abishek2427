@@ -2,9 +2,9 @@
 
 ### MCA Student | Aspiring Software Developer
 
-<p align="center">
-&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+%26+Java+Programmer;Aspiring+Software+Developer;Building+Practical+Applications;Always+Learning+and+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1200\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Python+%26+Java+Programmer;Aspiring+Software+Developer;Building+Practical+Applications;Always+Learning+and+Growing)" alt="Typing introduction" >
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+%26+Java+Programmer;Aspiring+Software+Developer;Building+Practical+Applications;Always+Learning+and+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1200\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Python+%26+Java+Programmer;Aspiring+Software+Developer;Building+Practical+Applications;Always+Learning+and+Growing)" alt="Typing introduction" />
+\</p>
 
 ---
 
@@ -24,9 +24,9 @@ I enjoy exploring new technologies, solving programming challenges, and building
 
 ## 🛠️ Technical Skills
 
-<p align="left">
-&#x20; <img src="[https://skillicons.dev/icons?i=python,java](https://skillicons.dev/icons?i=python,java)" alt="Python and Java skills" >
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java](https://skillicons.dev/icons?i=python,java)" alt="Python and Java skills" />
+\</p>
 
 ---
 
